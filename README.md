@@ -174,3 +174,4 @@ traitement par lots. Aucun envoi sur Internet.
 3. Choisissez une image ou un dossier, sélectionnez un modèle, cliquez sur **Upscayl**.
 
 [⬆️ English](#top) · [Deutsch](#deutsch)
+ 
